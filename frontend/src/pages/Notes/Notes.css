@@ -1,0 +1,135 @@
+.notes-page {
+    min-height: calc(100vh - 120px);
+    color: #183a5a;
+}
+
+.notes-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.notes-toolbar h2 {
+    margin: 0;
+}
+
+.notes-add-button,
+.notes-form-actions button,
+.note-delete {
+    border: 1px solid rgba(24, 58, 90, 0.24);
+    border-radius: 6px;
+    color: #183a5a;
+    background: transparent;
+    cursor: pointer;
+}
+
+.notes-add-button {
+    display: inline-grid;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    place-items: center;
+    border-radius: 50%;
+    background: transparent;
+    transition:
+        color 160ms ease,
+        border-color 160ms ease,
+        background 160ms ease,
+        transform 160ms ease;
+}
+
+.notes-add-button:hover {
+    color: #125a82;
+    border-color: #125a82;
+    background: rgba(220, 236, 247, 0.28);
+    transform: scale(1.08);
+}
+
+.notes-add-button:active {
+    transform: scale(0.96);
+}
+
+.notes-add-button:focus-visible {
+    outline: 2px solid rgba(18, 90, 130, 0.45);
+    outline-offset: 3px;
+}
+
+.notes-form {
+    display: grid;
+    gap: 10px;
+    margin-bottom: 20px;
+    padding: 14px;
+    border: 1px solid rgba(24, 58, 90, 0.16);
+    border-radius: 8px;
+    background: rgba(237, 247, 253, 0.42);
+}
+
+.notes-form textarea {
+    min-height: 120px;
+    resize: vertical;
+    padding: 12px;
+    border: 1px solid rgba(24, 58, 90, 0.24);
+    border-radius: 6px;
+    color: #183a5a;
+    background: rgba(255, 255, 255, 0.72);
+    font: inherit;
+}
+
+.notes-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+.notes-form-actions button {
+    padding: 8px 12px;
+}
+
+.notes-form-actions .notes-submit {
+    color: #ffffff;
+    border-color: #125a82;
+    background: #125a82;
+}
+
+.notes-error,
+.notes-empty {
+    color: #40516a;
+}
+
+.notes-list {
+    display: grid;
+    gap: 10px;
+}
+
+.note-item {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 14px;
+    border-bottom: 1px solid rgba(24, 58, 90, 0.12);
+}
+
+.note-content {
+    margin: 0 0 8px;
+    line-height: 1.7;
+    white-space: pre-wrap;
+}
+
+.note-time {
+    color: #66788a;
+    font-size: 13px;
+}
+
+.note-delete {
+    display: inline-grid;
+    flex: 0 0 auto;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    place-items: center;
+    border-radius: 50%;
+    background: transparent;
+}

@@ -1,0 +1,17 @@
+.home-poem {
+  min-height: calc(100vh - 120px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transform: translateY(-12vh);
+  text-align: center;
+}
+
+.home-poem p {
+  margin: 6px 0;
+  color: #183a5a;
+  font-size: clamp(20px, 3vw, 36px);
+  font-weight: 600;
+  letter-spacing: 0;
+}

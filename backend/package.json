@@ -1,0 +1,14 @@
+{
+  "name": "learn-log-backend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "dotenv": "latest",
+    "express": "latest",
+    "mysql2": "latest"
+  }
+}

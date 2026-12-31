@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Local environment variables
+backend/.env
+.env
+
+# Local databases
+backend/data/*.db
+*.sqlite
+*.sqlite3
+
+# Private keys
+*.pem
+*.pem.txt
+
+# Editor and OS files
+.vscode/
+.DS_Store
